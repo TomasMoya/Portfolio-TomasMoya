@@ -444,6 +444,7 @@
       <div class="navlinks" id="navLinks">
         <a href="#stack" data-i18n="nav.stack">// stack</a>
         <a href="#work" data-i18n="nav.work">// projects</a>
+        <a href="#employment" data-i18n="nav.employment">// employment</a>
         <a href="#guarantees" data-i18n="nav.guarantees">// how I work</a>
         <a href="#about" data-i18n="nav.about">// about me</a>
         <a href="#contact" data-i18n="nav.contact">// contact</a>
@@ -644,6 +645,38 @@
   </div>
 </section>
 
+<section id="employment">
+  <div class="wrap">
+    <div class="eyebrow" data-i18n="employment.eyebrow">formal employments</div>
+    <h2 data-i18n="employment.title">Where I've worked</h2>
+
+    <div class="project">
+      <div class="project-top">
+        <div>
+          <h3>TechForb</h3>
+          <div class="mono" style="font-size:12px; color:var(--ink-dim);"><span data-i18n="employment.p1.subtitle">FullStack Java + Angular · </span><span id="employmentDuration"></span></div>
+        </div>
+        <div class="live"><span class="dot" style="width:6px;height:6px;"></span><span data-i18n="employment.p1.live">currently working</span></div>
+      </div>
+      <p class="desc" data-i18n="employment.p1.desc">
+        I'm currently working in TechForb, an IT consulting firm in LATAM,
+        solving different problems in associated projects, building strong backends with Java + Spring
+        and creating aesthetic frontends in Angular.
+      </p>
+      <div class="taglist">
+        <span class="tag core">Spring Boot</span><span class="tag core">Java 21</span><span class="tag">Angular</span>
+        <span class="tag">PostgreSQL</span><span class="tag">Microservices</span><span class="tag">Team Work</span><span class="tag">Scrum</span>
+      </div>
+      <div class="challenge" data-i18n-html="employment.p1.challenge">
+        <b>TECHNICAL CHALLENGE</b>
+        I'm contributing in an automated agent who communicates with financial software and makes all the
+        flows without the help of an accounting officer. This development helps the company automate a tedious
+        workflow freeing up more time for technical work.
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="guarantees">
   <div class="wrap">
     <div class="guarantees-head">
@@ -775,6 +808,7 @@
     en: {
       'nav.stack': '// stack',
       'nav.work': '// projects',
+      'nav.employment': '// employment',
       'nav.guarantees': '// how I work',
       'nav.about': '// about me',
       'nav.contact': '// contact',
@@ -808,6 +842,12 @@
       'work.p3.subtitle': 'Document automation · freelance project',
       'work.p3.desc': 'Full-stack web system built for the Asociación Atlética del Valle that fully automates the organization of athletics competitions. Technically, it involved parsing Excel files with irregular structure (headers in dynamic positions, merged cells, rich text), manipulating the internal XML of .xlsx files with JSZip to preserve formatting without losing styles, and containerizing everything with Docker so the client can use it with a double-click, with nothing else to install.',
       'work.p3.challenge': '<b>TECHNICAL CHALLENGE</b> The real workflow it solves: each institution submits its Excel registration spreadsheet with its athletes and events. The system processes them all together and automatically generates an Excel file in the official competition format, organized by event, category and gender, ready to use on the day of the tournament.',
+      'employment.eyebrow': 'formal employments',
+      'employment.title': "Where I've worked",
+      'employment.p1.live': 'currently working',
+      'employment.p1.subtitle': 'FullStack Java + Angular · ',
+      'employment.p1.desc': 'Im currently working in TechForb, an IT consulting firm in LATAM, solving different problems in associated projects, building strong backends with Java + Spring and creating aesthetic frontends in Angular.',
+      'employment.p1.challenge': '<b>TECHNICAL CHALLENGE</b> Im contributing in an automated agent who communicates with financial software and makes all the flows without the help of an accounting officer. This development helps the company automate a tedious workflow freeing up more time for technical work.',
       'guarantees.eyebrow': 'how I work',
       'guarantees.title': 'My work<br>guarantees:',
       'guarantees.lead': 'Every project I deliver goes through the same processes I expect from a production system, not just code that works on my machine.',
@@ -844,6 +884,7 @@
     es: {
       'nav.stack': '// stack',
       'nav.work': '// proyectos',
+      'nav.employment': '// empleo',
       'nav.guarantees': '// cómo trabajo',
       'nav.about': '// sobre mí',
       'nav.contact': '// contacto',
@@ -877,6 +918,12 @@
       'work.p3.subtitle': 'Automatización de documentos · proyecto freelance',
       'work.p3.desc': 'Sistema web full-stack desarrollado para la Asociación Atlética del Valle que automatiza por completo la organización de competencias de atletismo. Técnicamente involucró parsear Excels con estructura irregular (encabezados en posiciones dinámicas, celdas combinadas, rich text), manipular XML interno de archivos .xlsx con JSZip para preservar el formato sin perder estilos, y contenerizar todo con Docker para que el cliente lo use con doble click sin instalar nada más.',
       'work.p3.challenge': '<b>DESAFÍO TÉCNICO</b> El flujo real que resuelve: cada institución entrega su planilla de inscripción en Excel con sus atletas y disciplinas. El sistema las procesa todas juntas y genera automáticamente un archivo Excel con el formato oficial de competición, organizado por disciplina, categoría y sexo, listo para usar el día del torneo.',
+      'employment.eyebrow': 'trabajos formales',
+      'employment.title': 'Dónde trabajé',
+      'employment.p1.live': 'actualmente trabajando',
+      'employment.p1.subtitle': 'FullStack Java + Angular · ',
+      'employment.p1.desc': 'Estoy actualmente trabajando en TechForb, una consultora IT de LATAM, resolviendo problemas en diferentes proyectos asociados, construyendo backends robustos con Java + Spring y creando frontends estéticos en Angular.',
+      'employment.p1.challenge': '<b>DESAFÍO TÉCNICO</b> Estoy contribuyendo en un agente automatizado que se comunica con los sistemas financieros y recrea todo el flujo de trabajo sin la ayuda de un agente contable. Ese desarrollo ayuda a la empresa automatizando un flujo tedioso, ofreciendo más tiempo para actividades técnicas.',
       'guarantees.eyebrow': 'cómo trabajo',
       'guarantees.title': 'Mi trabajo<br>garantiza:',
       'guarantees.lead': 'Cada proyecto que entrego pasa por los mismos procesos que espero de un sistema en producción, no solo código que funciona en mi computadora.',
@@ -933,6 +980,25 @@
       if (dict[key] !== undefined) el.setAttribute('title', dict[key]);
     });
     try { localStorage.setItem('lang', lang); } catch(e){}
+    updateEmploymentDuration();
+  }
+
+  function updateEmploymentDuration(){
+    var el = document.getElementById('employmentDuration');
+    if (!el) return;
+    var start = new Date(2026, 6, 1); // July 2026
+    var now = new Date();
+    var months = (now.getFullYear() - start.getFullYear()) * 12 + (now.getMonth() - start.getMonth());
+    if (now.getDate() < start.getDate()) months--;
+    if (months < 0) months = 0;
+    var lang = document.documentElement.getAttribute('lang') === 'es' ? 'es' : 'en';
+    var text;
+    if (lang === 'es') {
+      text = months <= 0 ? 'este mes' : (months === 1 ? '1 mes' : months + ' meses');
+    } else {
+      text = months <= 0 ? 'this month' : (months === 1 ? '1 month' : months + ' months');
+    }
+    el.textContent = text;
   }
 
   var savedLang = null;
